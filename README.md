@@ -12,7 +12,7 @@ Tutorial: https://youtu.be/uKsV4gb1zLQ
 
 Presentation: https://youtu.be/7VlbPO8fdak
 
-IO Page: https://j-dudas11.github.io/ds_201_FinalCapstone/
+IO Page: [https://j-dudas11.github.io/ds_201_FinalCapstone/](https://j-dudas11.github.io/ds_201_FinalCapstone/)
 
 
 # **1) Business Understanding**
