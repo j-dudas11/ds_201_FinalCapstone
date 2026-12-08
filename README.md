@@ -3,6 +3,33 @@ New York Knicks Performance Analysis
 
 GROUP: John Tapia, James Pfaff. Jacob Dudas
 
+This repository contains our final project for DS 201, which examines the factors that contribute to the New York Knicks' on-court success from 1992 to 2026. For more information, check out our tutorial, presentation, or run our code directly in Google Colab.
+
+## Table of Contents
+
+- [Business Understanding](#1-business-understanding)
+- [Data Understanding](#2-data-understanding)
+- [Data Preparation](#3-data-preparation)
+- [Modeling and Evaluation](#4-modelingevaluating)
+  - [Exploratory Data Analysis](#basic-eda)
+    - [Historical Performance](#historical-performance)
+    - [Changes in Shooting](#changes-in-shooting)
+    - [Boxplots of Wins and Losses](#boxplots-of-wins-and-losses)
+  - [Logistic Regression](#machine-learning-model-logistic-regression)
+    - [Time-Based Cross-Validation](#time-based-cross-validation)
+    - [Final Test: 2025–26](#final-test-202526)
+    - [Variable Importance](#which-variables-contribute-most-to-success)
+  - [Hypothesis Test](#hypothesis-test-does-the-importance-of-the-variables-change-over-time)
+- [Conclusion](#conclusion)
+- More Information
+  - [Tutorial Video](https://youtu.be/uKsV4gb1zLQ)
+  - [Presentation Video](https://youtu.be/7VlbPO8fdak)
+  - [Run Code in Google Colab](https://colab.research.google.com/drive/15L7K8fOC3olfUFvat0KeiAk92jla7hO9)
+  - [IO Page](https://j-dudas11.github.io/ds_201_FinalCapstone/index.html)
+  - [R Markdown File](knicks_analysis.Rmd)
+  - [Dataset](knicks_all_games.csv)
+  - [NBA Data Source](https://www.nba.com/stats)
+
 Imported libraries
 
 
