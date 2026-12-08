@@ -14,6 +14,8 @@ Presentation: https://youtu.be/7VlbPO8fdak
 
 IO Page: https://j-dudas11.github.io/ds_201_FinalCapstone/index.html
 
+Run the code here: [https://drive.google.com/file/d/15L7K8fOC3olfUFvat0KeiAk92jla7hO9/view?usp=sharing](https://colab.research.google.com/drive/15L7K8fOC3olfUFvat0KeiAk92jla7hO9)
+
 
 # **1) Business Understanding**
 
